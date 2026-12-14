@@ -30,7 +30,7 @@ I am a PhD Candidate in Economics at the [University of Minnesota](https://cla.u
 
 I expect to receive my PhD in May 2027. I earned my MA in Economics from the University of Minnesota in 2024 and my BA in Mathematics and Religion from Carleton College in 2019.
 
-I am on the 2026-2027 job market. I primarily do structural microeconomics and my main field is household finance with a particular interest in economic mobility, race and inequality, and the distributional effects of policy. My job market paper, "The Consequences of Debt and the Tradeoff of Bankruptcy" is one example of that agenda.
+I am on the 2026-2027 job market. I specialize in structural microeconomics with a primary focus on household finance. My research interests include economic mobility, race and inequality, and the distributional effects of policy. My job market paper, “The Consequences of Debt and the Tradeoff of Bankruptcy,” is one example of this broader research agenda.
 
 #### Research Interests:
 - Household Finance
